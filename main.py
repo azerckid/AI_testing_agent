@@ -79,7 +79,7 @@ def draft_response(state: EmailState) -> EmailState:
         Guidelines:
         - Urgent: Be professional and promise quick action.
         - Normal: Be polite and say you will get back soon.
-        - Spam: Be very brief or dismissive (or just say 'Go away' if it's obvious spam).
+        - Spam: State that the message has been flagged as spam and filtered.
         """
     )
     return {
