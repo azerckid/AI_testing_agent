@@ -1850,6 +1850,7 @@ dependencies = [
     { name = "langgraph-cli", extra = ["inmem"] },
     { name = "pytest" },
     { name = "python-dotenv" },
+    { name = "typing-extensions" },
 ]
 
 [package.dev-dependencies]
@@ -1866,6 +1867,7 @@ requires-dist = [
     { name = "langgraph-cli", extras = ["inmem"], specifier = "==0.4.0" },
     { name = "pytest", specifier = "==8.4.2" },
     { name = "python-dotenv", specifier = "==1.1.1" },
+    { name = "typing-extensions", specifier = ">=4.15.0" },
 ]
 
 [package.metadata.requires-dev]
